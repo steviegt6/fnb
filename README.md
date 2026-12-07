@@ -1,7 +1,7 @@
 # fnb
 
-> Known historically as TML.Patcher (`tml-patcher`).
+> formerly known as tml patcher
 
 ---
 
-**fnb** is a command line utility and set of related tools for manipulating files related to Terraria/tModLoader and XNA.
+**fnb** is something
